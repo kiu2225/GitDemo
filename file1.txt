@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 check if connected to GitHub
 
 
 I am using this to pull to GitDemo from gitstuff
+=======
+file1222
+
+3rd update
+>>>>>>> f739b2455689711d6f211f213a2b684a89f956c7

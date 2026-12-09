@@ -1,3 +1,14 @@
+<<<<<<< HEAD
 lets check if this is connected to remote
 
 hello im going to u se this to pull
+=======
+Hello
+
+john 222  78979  kjjiu
+
+
+stageee 22
+
+3rd update is here  how are you
+>>>>>>> f739b2455689711d6f211f213a2b684a89f956c7
